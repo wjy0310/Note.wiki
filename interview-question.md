@@ -21,3 +21,15 @@ https://www.cnblogs.com/guanghe/p/10524314.html
  1.hashMap 数据结构
  2.hashMap 怎么避免重hash？
 ```
+
+**redis**
+```
+redis zset 数据结构
+redis hash 单线程如何避免数据过大 hash 做扩容的时候 假死？
+```
+
+**数据库**
+```
+1.脏读 幻读
+2.数据库事务隔离级别
+```
