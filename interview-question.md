@@ -2,7 +2,7 @@
 **2.JVM **  
 ***1.> 新生代 结构类型 ，采用了什么垃圾回收算法（复制算法）？***
 ```
-https://www.cnblogs.com/guanghe/p/10524314.html<br/>
+https://www.cnblogs.com/guanghe/p/10524314.html
 ```
 ***2.> 哪些对象可以作为GC ROOT对象？***
 ```    
@@ -11,4 +11,10 @@ https://www.cnblogs.com/guanghe/p/10524314.html<br/>
     2、方法区中类静态属性实体引用的对象。
     3、方法区中常量引用的对象。
     4、本地方法栈中JNI引用的对象。
+```
+
+**数据结构**  
+```
+ 1.hashMap 数据结构
+ 2.hashMap 怎么避免重hash？
 ```
