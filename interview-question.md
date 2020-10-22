@@ -1,4 +1,4 @@
-1.算法
+1.算法<br/>
 2.JVM 
 1.> 新生代 结构类型 ，采用了什么垃圾回收算法（复制算法）？
     https://www.cnblogs.com/guanghe/p/10524314.html
