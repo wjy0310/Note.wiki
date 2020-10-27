@@ -9,3 +9,6 @@ https://sanii.cn/article/269
 
 
 jstack -l 123 >> d:/123.txt 将进程123 输出到文件中
+
+
+https://blog.csdn.net/yiifaa/article/details/76013837 死锁情况处理
